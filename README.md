@@ -1,16 +1,26 @@
-## Hi there 👋
+Hi, I'm Abdulhamiid 👋
 
-<!--
-**abdulHamiid7/Abdulhamiid7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Self-taught Developer | Computer Vision Enthusiast
 
-Here are some ideas to get you started:
+- 🔭 Currently working on Python & Computer Vision projects.
+- 🌱 Learning Machine Learning, AI, and Cybersecurity.
+- 💡 Interested in building useful software and AI solutions.
+- 🎯 My goal is to become a skilled Software Engineer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Technologies & Tools
+
+- Python
+- HTML
+- CSS
+- JavaScript
+- C++
+- OpenCV
+- Git & GitHub
+
+📫 Connect With Me
+
+- GitHub: "@Abulhamiid7" (https://github.com/abdulhamiid7)
+
+---
+
+⭐ Thanks for visiting my profile!
