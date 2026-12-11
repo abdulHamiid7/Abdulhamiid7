@@ -20,6 +20,9 @@ Hi, I'm Abdulhamiid 👋
 📫 Connect With Me
 
 - GitHub: "@Abulhamiid7" (https://github.com/abdulhamiid7)
+- LinkedIn: https://www.linkedin.com/in/abdulhamiid-mustaph/
+- Instagram: https://www.instagram.com/hamiidz_7?knvt=MTgyenpqZHdrOWdjaw==
+- Tiktok: http://tiktok.com/@abduu7.7
 
 ---
 
